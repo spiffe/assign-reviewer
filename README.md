@@ -45,10 +45,15 @@ GitHub does not always run the capture half. The run waits for approval on
 a first-time contributor's pull request, is not created while the pull
 request has a merge conflict, and can fail or be cancelled. The reconcile
 action looks at recently reviewed pull requests and reapplies the move of
-the latest review when it was lost. It stands down when a push or any
-later assignee change shows that somebody already decided the court. It
-also stands down when that review hands the ball to the author and a
-review was requested from a pool member after it.
+the latest review when it was lost. It does so too when the pull request
+has no assignee, as the review would have assigned one whoever held the
+ball. When the author has replied since a pool member's review that was
+lost, it gives the ball to that reviewer, which is where the review and
+the replies together would have left it. It stands down when a push or
+any later assignee change shows that somebody already decided the court.
+It also stands down when that review hands the ball to the author and a
+review was requested from a pool member after it, unless the author had
+already replied by then.
 
 ## Opting in
 
